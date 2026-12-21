@@ -6016,6 +6016,8 @@
       if (totalPapers > 0) btn.classList.remove('hidden');
       else btn.classList.add('hidden');
     }
+    function escapeHtml(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+    
 
     function openNtaPicker() {
       const modal = document.getElementById('ntaPickerModal');
