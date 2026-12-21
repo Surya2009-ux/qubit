@@ -6804,6 +6804,7 @@
     }
 
     // Wire NTA v39 events
+    document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('openNtaMockBtn')?.addEventListener('click', openNtaPicker);
     document.getElementById('ntaPickerCloseBtn')?.addEventListener('click', () => document.getElementById('ntaPickerModal').classList.remove('open'));
     document.getElementById('ntaExitBtn')?.addEventListener('click', () => {
@@ -6856,6 +6857,7 @@
     });
     setInterval(updateNtaButtonVisibility, 2500);
     setTimeout(updateNtaButtonVisibility, 800);
+      });
 
 </script>
 
